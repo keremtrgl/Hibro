@@ -1,6 +1,6 @@
-# Geliyo → Google Play yayın talimatı (yerel Claude oturumu için)
+# Geliyo → Google Play yayın talimatı
 
-> **Bu dosya kimin için?** Kullanıcının kendi bilgisayarında çalışan Claude Code oturumu için. Amaç: Geliyo Android uygulamasını Google Play'e profesyonel biçimde, Play politikalarına uygun olarak yüklemek.
+> **Bu dosya kimin için?** Uygulamayı kendi bilgisayarından yayımlayacak kişi için. Amaç: Geliyo Android uygulamasını Google Play'e profesyonel biçimde, Play politikalarına uygun olarak yüklemek.
 > **Dil:** Kullanıcıyla Türkçe konuş. Kısa ve net ol.
 > **Tarih:** 26 Kasım 2026 · uygulama 0.5.0 (`version: 0.5.0+5`)
 
@@ -21,7 +21,7 @@
 3. Play Console'da **geri alınamaz** adımlar (üretime yayın, uygulama silme, kimlik seçimi, ödeme) öncesinde kullanıcıya sor.
 4. Kullanıcının kişisel bilgilerini (ad, adres, e-posta) mağaza metnine kendiliğinden yazma; ondan iste.
 
-### İnsanın yapması gerekenler (Claude yapamaz)
+### İnsanın yapması gerekenler (elle yapılır)
 - Google Play geliştirici hesabı açmak (tek seferlik **25 $**), kimlik doğrulaması (kimlik belgesi, telefon), kişisel/kuruluş hesabı seçimi. Kuruluş hesabı için D-U-N-S numarası gerekir.
 - Ödeme, Google hesabıyla giriş, 2 adımlı doğrulama.
 - Keystore şifresini belirlemek ve yedeklemek.
@@ -100,7 +100,7 @@ flutter build appbundle --release \
 
 ## 4. Play Console adımları
 
-Kullanıcı Play Console'a kendisi girer. Tarayıcı aracın varsa (Claude in Chrome vb.) form doldurmada yardım edebilirsin. Her **"Gönder/Yayınla"** öncesinde onay al.
+Kullanıcı Play Console'a kendisi girer. Tarayıcı aracın varsa form doldurmada yardım edebilirsin. Her **"Gönder/Yayınla"** öncesinde onay al.
 
 ### 4.1 Uygulama oluştur
 - Uygulama adı: **Geliyo** (mağaza başlığı için alternatif: "Geliyo: Otobüs, Metro, Rota", 30 karaktere kadar)
